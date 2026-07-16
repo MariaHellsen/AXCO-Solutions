@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AXCO Solutions Design System
+   European consulting aesthetic - clean, trustworthy, professional
+   All colors in HSL format
+*/
+
+@layer base {
+  :root {
+    /* AXCO Solutions Design System
+       Main background: #050A30 | Content cards: #5cb6F9
+       Light borders/dividers: #D9E1E8 | Dark blue sections: #0D2B4D
+       Text: #FFFFFF (all text white)
+       All colors in HSL format
+    */
+    --background: 233 80% 11%;
+    --foreground: 0 0% 100%;
+
+    --card: 207 66% 58%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 207 66% 58%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Primary - AXCO light blue (buttons, links, accents) */
+    --primary: 205 92% 67%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - AXCO dark blue (dark sections) */
+    --secondary: 212 71% 18%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 228 35% 18%;
+    --muted-foreground: 0 0% 90%;
+
+    /* Accent - Steel blue */
+    --accent: 211 53% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 207 24% 88%;
+    --input: 207 24% 88%;
+    --ring: 205 92% 67%;
+
+    --radius: 0.5rem;
+
+    /* Extended AXCO blue palette */
+    --axco-50: 205 90% 95%;
+    --axco-100: 205 85% 90%;
+    --axco-200: 205 80% 80%;
+    --axco-300: 205 75% 70%;
+    --axco-400: 205 70% 60%;
+    --axco-500: 205 92% 67%;
+    --axco-600: 212 65% 24%;
+    --axco-700: 212 71% 18%;
+    --axco-800: 212 75% 14%;
+    --axco-900: 212 80% 10%;
+
+    /* Slate grays - cool blue-gray, aligned with neutrals */
+    --slate-50: 210 20% 97%;
+    --slate-100: 210 22% 93%;
+    --slate-200: 208 25% 88%;
+    --slate-300: 210 18% 78%;
+    --slate-400: 212 15% 58%;
+    --slate-500: 212 18% 42%;
+    --slate-600: 212 25% 30%;
+    --slate-700: 212 30% 22%;
+    --slate-800: 212 33% 16%;
+    --slate-900: 212 35% 11%;
+
+    /* Success/Trust green */
+    --success: 158 64% 40%;
+    --success-foreground: 0 0% 100%;
+
+    /* Sidebar */
+    --sidebar-background: 233 80% 11%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 205 92% 67%;
+    --sidebar-primary-foreground: 233 80% 11%;
+    --sidebar-accent: 212 71% 18%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 207 24% 88%;
+    --sidebar-ring: 205 92% 67%;
+
+    /* Custom gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(212 71% 18%) 0%, hsl(212 65% 24%) 50%, hsl(205 92% 67%) 100%);
+    --gradient-overlay: linear-gradient(180deg, hsla(233, 80%, 11%, 0.5) 0%, hsla(212, 71%, 18%, 0.4) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(205 92% 67%) 0%, hsl(205 85% 60%) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(212 71% 18%) 0%, hsl(212 65% 24%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsla(205, 92%, 67%, 0.05);
+    --shadow-md: 0 4px 6px -1px hsla(205, 92%, 67%, 0.08), 0 2px 4px -2px hsla(205, 92%, 67%, 0.04);
+    --shadow-lg: 0 10px 15px -3px hsla(205, 92%, 67%, 0.08), 0 4px 6px -4px hsla(205, 92%, 67%, 0.04);
+    --shadow-xl: 0 20px 25px -5px hsla(205, 92%, 67%, 0.1), 0 8px 10px -6px hsla(205, 92%, 67%, 0.04);
+    --shadow-card: 0 0 0 1px hsla(207, 24%, 88%, 0.5), 0 4px 12px hsla(233, 80%, 11%, 0.3);
+    --shadow-card-hover: 0 0 0 1px hsla(205, 92%, 67%, 0.5), 0 12px 24px hsla(233, 80%, 11%, 0.4);
+  }
+
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 217 71% 25%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 38 92% 50%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 212 27% 84%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', system-ui, sans-serif;
+    @apply font-semibold tracking-tight;
+  }
+
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  /* Hero section styling */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  .hero-overlay {
+    background: var(--gradient-overlay);
+  }
+
+  /* Card variants */
+  .card-elevated {
+    box-shadow: var(--shadow-card);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+  }
+
+  .card-elevated:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-2px);
+  }
+
+  /* CTA button gradient */
+  .btn-cta {
+    background: var(--gradient-cta);
+    @apply text-secondary-foreground font-semibold;
+  }
+
+  /* Section styling */
+  .section-padding {
+    @apply py-8 lg:py-11;
+  }
+
+  .container-narrow {
+    @apply max-w-4xl mx-auto;
+  }
+
+  /* Process step connector */
+  .process-connector {
+    @apply relative;
+  }
+
+  .process-connector::after {
+    content: '';
+    @apply absolute top-1/2 left-full w-full h-0.5 bg-border hidden lg:block;
+    transform: translateY(-50%);
+  }
+
+  /* Text utilities */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Selection color */
+  ::selection {
+    @apply bg-primary/20 text-foreground;
+  }
+}
+
+@layer utilities {
+  /* Animation utilities */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  /* Stagger delays */
+  .delay-100 { animation-delay: 100ms; }
+  .delay-200 { animation-delay: 200ms; }
+  .delay-300 { animation-delay: 300ms; }
+  .delay-400 { animation-delay: 400ms; }
+  .delay-500 { animation-delay: 500ms; }
+}
